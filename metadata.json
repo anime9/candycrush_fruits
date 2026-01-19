@@ -1,0 +1,5 @@
+{
+  "name": "Emoji Crush AI",
+  "description": "A delightful, AI-powered match-3 game featuring fruits, animals, and gems. Uses Gemini to generate dynamic level themes and encouragement.",
+  "requestFramePermissions": []
+}
